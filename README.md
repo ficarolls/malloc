@@ -67,7 +67,7 @@ make re_debug # remove all files and compile it again with debug flags
 
 ## Implementation
 
-To understand in detail this implementation, [**please refer to the wiki**](https://github.com/fica99/malloc/wiki) of this project.
+To understand in detail this implementation, [**please refer to the wiki**](https://github.com/ficarolls/malloc/wiki) of this project.
 
 ## Testing
 

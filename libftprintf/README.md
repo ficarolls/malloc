@@ -21,7 +21,7 @@ The goal is to create a library called libftprintf.a from the source files so I 
 To create that library, after downloading/cloning this project, cd into the project and call `make`:
 
 ```
-git clone https://github.com/fica99/libftprintf
+git clone https://github.com/ficarolls/libftprintf
 cd libftprintf
 make
 ```
